@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "answer": "Go to the Sign in page and click 'Forgot password'. Enter your email address and follow the reset link. If you do not receive the email within a few minutes, check your spam folder or contact support."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "Open Settings > Billing > Subscription and click Cancel plan. Your subscription remains active until the current billing period ends unless you selected the immediate cancellation option."
+  },
+  {
+    "question": "How do I update my billing information?",
+    "answer": "Navigate to Settings > Billing > Payment Methods and add or replace your card. Make sure to save the changes before leaving the page."
+  },
+  {
+    "question": "Where do I find my invoice history?",
+    "answer": "Visit Settings > Billing > Invoices to view all past and current invoices. You can download each invoice in PDF format."
+  },
+  {
+    "question": "Why is the app running slowly?",
+    "answer": "Slow performance is often caused by large datasets, weak network connectivity, or outdated browser cache. Try refreshing the page, clearing cached files, and checking your internet connection."
+  },
+  {
+    "question": "How do I contact support?",
+    "answer": "You can contact support by clicking the Help button in the app or sending an email to support@acmecloud.example. Include your account email and a brief description of the issue."
+  }
+]
